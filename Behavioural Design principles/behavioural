@@ -1,0 +1,21 @@
+Code reusability - patterns provide proven solutions that can be applied in multiple projects
+Maintainabiliy - clean, understandable and structured code
+Communication - Design patterns helps in structuring code and support future scaling with fewer refactors
+Efficiency - Avoids reinventing the wheel based
+
+
+Behavioural patterns focus on how objects communicate and interact, managing the flow of information between entities
+They simplify complex control flow be defining clear communication and behaviour among objects
+solutions for  managing obj relationships and communication protocol to promote loose coupling
+
+
+Observer Pattern
+Strategy Pattern
+Command Pattern
+Template Pattern
+Iterator Pattern
+State Pattern
+Mediator Pattern
+Memento Pattern
+
+

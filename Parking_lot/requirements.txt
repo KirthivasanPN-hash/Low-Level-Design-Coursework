@@ -1,0 +1,30 @@
+implementation of a parking lot :
+
+1. Multiple levels -- each level with certain no. of parking lots
+2. It should support different types of vehicles
+3. Each parking spot support specific type of vehicles
+4. Assign parking spot to vehicle upon entry and release it when the vehicle exits
+5. Multiple entry and exit points and support concurrent access
+
+
+Classes, Interfaces and Enumerations:
+
+1. ParkingLot class follows singleton pattern --> only one instance of parking lot exists | maintains a list of levels  and provides a method to park and unpark vehicles
+
+2. Level class -- represents level in parking lot -- contains a list of parking spots -- handles parking and unparking of vehicles
+
+3. Parkingspot class represents an individual parking spot and tracks  availability and parking vehicle
+
+4. Vehicle class -- abstract class for different types of vehicles
+
+5. Vehicle type -- enum defines the different types of vehicles supported by parking lot
+
+6. Multi-threading is achieved via use of synchronized keyword on critical sections
+
+7. Main class demonstrates usage of parking lot
+
+
+Design Patterns Used:
+Singleton Pattern: Ensures only one instance of the ParkingLot class.
+Factory Pattern (optional extension): Could be used for creating vehicles based on input.
+Observer Pattern (optional extension): Could notify customers about available spots.
